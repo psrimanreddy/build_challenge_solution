@@ -1,0 +1,11 @@
+date,customer,product,quantity,price
+2025-10-01,CustomerA,Widget,3,19.99
+2025-10-02,CustomerB,Gadget,1,29.99
+2025-10-03,CustomerA,Gadget,2,29.99
+2025-11-01,CustomerC,Widget,5,19.99
+2025-11-02,CustomerB,Thingamajig,4,9.99
+2025-11-03,CustomerA,Widget,2,19.99
+2025-12-01,CustomerD,Gadget,1,29.99
+2025-12-02,CustomerC,Thingamajig,3,9.99
+2025-12-03,CustomerB,Widget,2,19.99
+2025-12-04,CustomerD,Widget,1,19.99
